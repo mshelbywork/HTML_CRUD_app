@@ -1,0 +1,34 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <link rel='style-sheet' href='style-sheet.css'/>
+        <meta charset="UTF-8">
+        <title>Intake-form</title>
+
+    </head>
+    <body>
+        <h1>Please submit form below, We'll reach out shortly!</h1>
+        <form action="https://laughing-orbit-96j6qrgjv74cp4r4-8000.app.github.dev/leads" method="POST">
+            <label for='first_name'>First Name</label>
+            <input type="text" id="first_name" name="first_name" placeholder="John">
+
+            <label for='last_name'>Last Name</label>
+            <input type="text" id="last_name" name="last_name" placeholder="Smith" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="number" id="phone" name="phone"
+            
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="JohnSmith@example.com" required>
+
+            <select name="source" id="src">
+                <option value="Facebook Ad">Facebook</option>
+                <option value="Google Ad">Google</option>
+                <option value="Social Media">Social Media</option>
+                <option value="Search">Other</option>
+            </select>
+          
+            <input type="submit" id="submit" value="submit">
+        </form>
+    </body>
+</html>
